@@ -1,0 +1,12 @@
+8 bits trial 1: 835.3 ms, 24874 bytes, correct=True
+8 bits trial 2: 797.2 ms, 24874 bytes, correct=True
+8 bits trial 3: 891.5 ms, 24874 bytes, correct=True
+16 bits trial 1: 1390.5 ms, 49537 bytes, correct=True
+16 bits trial 2: 1471.1 ms, 49538 bytes, correct=True
+16 bits trial 3: 1305.5 ms, 49538 bytes, correct=True
+32 bits trial 1: 2612.1 ms, 98864 bytes, correct=True
+32 bits trial 2: 2637.7 ms, 98862 bytes, correct=True
+32 bits trial 3: 2488.7 ms, 98864 bytes, correct=True
+64 bits trial 1: 6117.0 ms, 197515 bytes, correct=True
+64 bits trial 2: 5625.9 ms, 197515 bytes, correct=True
+64 bits trial 3: 5792.7 ms, 197518 bytes, correct=True

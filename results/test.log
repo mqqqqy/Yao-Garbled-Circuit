@@ -1,0 +1,9 @@
+test_all_3bit_gc (test_yao.TestYao.test_all_3bit_gc) ... ok
+test_end_to_end (test_yao.TestYao.test_end_to_end) ... ok
+test_invalid (test_yao.TestYao.test_invalid) ... ok
+test_ot_both_choices (test_yao.TestYao.test_ot_both_choices) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.645s
+
+OK
